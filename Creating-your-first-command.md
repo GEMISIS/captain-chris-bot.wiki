@@ -9,5 +9,8 @@ Adding commands is fairly straightforward, simply update the [Commands array in 
 Now you can run the command with the following:
 
 ```bash
+# Build first so your code is compiled!
+npm run build
+# Now test the command
 npm run command '{"name": "poke", "options": [{"value": "123"}]}'
 ```
