@@ -4,7 +4,7 @@ TBD
 
 # Connecting the Command to the Bot
 
-Adding commands is fairly straightforward, simple update the [Commands array in src/commands/command-list.ts](../src/commands/command-list.ts#L27) with your command.
+Adding commands is fairly straightforward, simply update the [Commands array in src/commands/command-list.ts](https://github.com/GEMISIS/captain-chris-bot/blob/main/src/commands/command-list.ts#L32) with your command.
 
 Now you can run the command with the following:
 
