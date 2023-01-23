@@ -12,7 +12,7 @@ Looking to get up and running fast? Here are the relevant pages to get you build
 
 - [Setting up your environment](Setting-up-your-environment)
 - [Running commands locally](Running-commands-locally)
-- [Creating your first command](#)
+- [Creating your first command](Creating-your-first-command)
 
 # Diving Deeper
 
