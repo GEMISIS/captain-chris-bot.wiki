@@ -10,8 +10,8 @@ Captain Chris is the Mascot of [Christopher Newport University (CNU)](https://cn
 
 Looking to get up and running fast? Here are the relevant pages to get you building commands quickly:
 
-- [Setting up your environment](../Setting-up-your-environment)
-- [Running commands locally](../Running-commands-locally)
+- [Setting up your environment](Setting-up-your-environment)
+- [Running commands locally](Running-commands-locally)
 - [Creating your first command](#)
 
 # Diving Deeper
