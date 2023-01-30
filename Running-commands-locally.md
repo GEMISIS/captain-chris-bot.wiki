@@ -49,4 +49,6 @@ npm run command {"name": "add", "options": [{"name": "a", "value": "1"},{"name":
 # FAQ
 
 - **I tried to run my command, but it can't be found. Why is that?**
-   - A few things could cause this: First, make sure you've built your project with `npm run build`. Commands run the compiled JavaScript code, not the uncompiled TypeScript code. Second, ensure you have updated [the list of commands](https://github.com/GEMISIS/captain-chris-bot/blob/main/src/commands/command-list.ts#L32) with your command.
+   - A few things could cause this:
+      - First, make sure you've built your project with `npm run build`. Commands run the compiled JavaScript code, not the uncompiled TypeScript code.
+      - Second, ensure you have updated [the list of commands](https://github.com/GEMISIS/captain-chris-bot/blob/main/src/commands/command-list.ts#L32) with your command.
