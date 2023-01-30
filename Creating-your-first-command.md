@@ -1,6 +1,6 @@
 # Creating the Command Itself
 
-In this tutorial, we will be creating an `add` command for the bot. This command will take in two variables (`a` and `b`), add these numbers together, and then output the result.
+In this tutorial, we will be creating an `add` command for the bot. This command will take in two variables (`a` and `b`), add these numbers together, and then output the result. You can see the final sample code as a commit [here](https://github.com/GEMISIS/captain-chris-bot/pull/3/commits/c23a6f298b00b0fe1782bf87ca8023eafe5bab7c).
 
 ## Step 1: Create the Command File
 
