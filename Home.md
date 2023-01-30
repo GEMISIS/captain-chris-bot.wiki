@@ -4,7 +4,9 @@ Welcome to the Captain Chris Bot wiki! This wiki covers everything you need to k
 
 Captain Chris is the Mascot of [Christopher Newport University (CNU)](https://cnu.edu/), named after [Christopher Newport](https://en.wikipedia.org/wiki/Christopher_Newport). The Captain Chris Bot is a chat bot meant for services like Discord and Slack, allowing you to issue it commands. It contains a variety of commands relevant to CNU students, alumni, and other friends of the university. Servers that have the bot available on it get access to a variety of commands from it, including (but not limited to):
 
-- TBD
+- `hello`: Has the bot simply say hello to you
+- `poke`: Takes another user as an input and "pokes" them
+- `whoareyou`: Gives a brief description of the bot.
 
 # Quick Start
 
